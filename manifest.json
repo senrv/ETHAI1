@@ -1,0 +1,10 @@
+{
+  "name": "EthicAI Tracker",
+  "short_name": "EthicAI",
+  "description": "Aplikasi pelacak tantangan 7 hari untuk membantu mahasiswa menggunakan AI secara etis, kritis, aman, jujur, dan ramah lingkungan.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#03122F",
+  "theme_color": "#03122F",
+  "orientation": "portrait-primary"
+}

@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#03122F" />
+  <title>EthicAI Tracker — AI Ethics Companion (Tantangan 7 Hari)</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Ambient Twilight Background Orbs -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- ================= LANDING PAGE ================= -->
+  <div id="landing-view" class="landing-view">
+    <header class="landing-header container">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L4 6v6c0 5.25 3.4 9.74 8 11 4.6-1.26 8-5.75 8-11V6l-8-4z"/>
+            <path d="M9 12l2 2 4-4"/>
+          </svg>
+        </div>
+        <div>
+          <span class="brand-name">EthicAI Tracker</span>
+          <span class="brand-sub">AI Ethics Companion</span>
+        </div>
+      </div>
+      <div class="landing-nav-actions">
+        <button class="btn btn-ghost btn-sm" id="btn-landing-dashboard" type="button">Masuk Dashboard</button>
+      </div>
+    </header>
+
+    <main class="container landing-main">
+      <section class="hero">
+        <div class="hero-content">
+          <div class="pill-badge">
+            <span class="pill-dot"></span>
+            Global Citizenship Action Map • Etika AI
+          </div>
+          <h1 class="hero-title">
+            Gunakan AI dengan <span class="text-coral">Etis</span>, <span class="text-mauve">Kritis</span>, Aman, dan Ramah Lingkungan.
+          </h1>
+          <p class="hero-subtitle">
+            Tantangan 7 hari praktis bagi mahasiswa untuk membangun kebiasaan akademik bebas plagiarisme, menjaga privasi data, memverifikasi fakta dengan sumber primer, dan bersikap transparan — tanpa registrasi rumit.
+          </p>
+          <div class="hero-cta-group">
+            <button class="btn btn-primary btn-lg" id="btn-start-challenge" type="button">
+              <span>Mulai Tantangan 7 Hari</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </button>
+            <button class="btn btn-secondary btn-lg" id="btn-continue-challenge" type="button" hidden>
+              Lanjutkan Progres
+            </button>
+          </div>
+          <div class="hero-meta">
+            <span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              Tanpa login rumit
+            </span>
+            <span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              Data tersimpan lokal di perangkat
+            </span>
+            <span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              5–10 menit per hari
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-preview">
+          <div class="preview-card glass-card">
+            <div class="preview-header">
+              <span class="tag tag-coral">Hari 1 – 7</span>
+              <span class="preview-status">Siap Dimulai</span>
+            </div>
+            <div class="preview-ring-row">
+              <div class="mini-ring">
+                <svg viewBox="0 0 80 80">
+                  <circle cx="40" cy="40" r="32" class="ring-track"></circle>
+                  <circle cx="40" cy="40" r="32" class="ring-fill" stroke-dasharray="201" stroke-dashoffset="54"></circle>
+                </svg>
+                <span>73%</span>
+              </div>
+              <div>
+                <h3>Peta Aksi Etika AI</h3>
+                <p>8 Prinsip terukur dari Baseline hingga Evaluasi Akhir.</p>
+              </div>
+            </div>
+            <div class="preview-list">
+              <div class="preview-item">
+                <span class="check-dot done"></span>
+                <div>
+                  <strong>Prompt Privacy Checker</strong>
+                  <small>0 data pribadi & sensitif terunggah</small>
+                </div>
+              </div>
+              <div class="preview-item">
+                <span class="check-dot done"></span>
+                <div>
+                  <strong>Source Cross-Check Log</strong>
+                  <small>Minimal 2 sumber primer terpercaya</small>
+                </div>
+              </div>
+              <div class="preview-item">
+                <span class="check-dot active"></span>
+                <div>
+                  <strong>Generator Catatan Transparansi</strong>
+                  <small>Templat jujur siap tempel ke tugas</small>
+                </div>
+              </div>
+              <div class="preview-item">
+                <span class="check-dot"></span>
+                <div>
+                  <strong>Refleksi & Partner Review</strong>
+                  <small>Umpan balik teman, ketua kelas & dosen</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Problem Section -->
+      <section class="landing-section">
+        <div class="section-head">
+          <span class="eyebrow">Masalah yang Ingin Diselesaikan</span>
+          <h2>Mengapa Mahasiswa Butuh Pendamping Etika AI?</h2>
+        </div>
+        <div class="grid-3">
+          <article class="feature-card">
+            <div class="icon-box coral">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            </div>
+            <h3>Halusinasi & Bias Informasi</h3>
+            <p>Menyalin jawaban AI tanpa cek silang membuat tugas rentan memuat fakta keliru, referensi palsu, dan sudut pandang bias.</p>
+          </article>
+          <article class="feature-card">
+            <div class="icon-box mauve">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+            <h3>Kebocoran Data Pribadi</h3>
+            <p>Mengunggah NIM, email, data responden riset, atau tugas teman ke prompt AI publik berisiko melanggar privasi dan keamanan data.</p>
+          </article>
+          <article class="feature-card">
+            <div class="icon-box navy">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="9" y1="15" x2="15" y2="15"/></svg>
+            </div>
+            <h3>Transparansi & Integritas</h3>
+            <p>Batas antara bantuan AI dan plagiarisme sering kabur. Diperlukan deklarasi penggunaan AI yang jelas, jujur, dan bertanggung jawab.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- 7-Day Program Overview -->
+      <section class="landing-section">
+        <div class="section-head">
+          <span class="eyebrow">Alur Program 7 Hari</span>
+          <h2>Ringkasan Perjalanan Transformasi Anda</h2>
+        </div>
+        <div class="timeline-strip" id="landing-timeline">
+          <!-- Populated by JS -->
+        </div>
+      </section>
+
+      <section class="landing-cta-banner glass-card">
+        <div>
+          <h2>Siap Membangun Kebiasaan AI yang Lebih Bijak?</h2>
+          <p>Mulai dari pengisian Baseline singkat (1 menit), lalu ikuti misi harian hingga evaluasi Hari ke-7.</p>
+        </div>
+        <button class="btn btn-primary btn-lg" id="btn-start-challenge-bottom" type="button">
+          Mulai Tantangan 7 Hari
+        </button>
+      </section>
+    </main>
+
+    <footer class="landing-footer container">
+      <p>EthicAI Tracker • Terinspirasi dari <strong>Global Citizenship Action Map (Etika AI)</strong> untuk mahasiswa.</p>
+    </footer>
+  </div>
+
+  <!-- ================= APP SHELL ================= -->
+  <div id="app-shell" class="app-shell" hidden>
+    <!-- Desktop Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-top">
+        <button class="brand brand-btn" id="btn-back-landing" type="button" title="Kembali ke Halaman Utama">
+          <div class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2L4 6v6c0 5.25 3.4 9.74 8 11 4.6-1.26 8-5.75 8-11V6l-8-4z"/>
+              <path d="M9 12l2 2 4-4"/>
+            </svg>
+          </div>
+          <div>
+            <span class="brand-name">EthicAI Tracker</span>
+            <span class="brand-sub">AI Ethics Companion</span>
+          </div>
+        </button>
+
+        <nav class="side-nav" aria-label="Menu Utama">
+          <button class="nav-item active" data-view="dashboard" type="button">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
+            <span>Beranda</span>
+          </button>
+          <button class="nav-item" data-view="baseline" type="button">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>
+            <span>Baseline & Evaluasi</span>
+          </button>
+          <button class="nav-item" data-view="missions" type="button">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            <span>Aksi 7 Hari</span>
+          </button>
+          <button class="nav-item" data-view="vault" type="button">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+            <span>Bukti (Vault)</span>
+          </button>
+          <button class="nav-item" data-view="reflection" type="button">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            <span>Refleksi & Partner</span>
+          </button>
+        </nav>
+
+        <div class="sidebar-tools">
+          <div class="sidebar-label">Alat Cepat Etika AI</div>
+          <button class="tool-shortcut" data-open-tool="privacy" type="button">
+            <span class="dot coral"></span>
+            Prompt Privacy Checker
+          </button>
+          <button class="tool-shortcut" data-open-tool="crosscheck" type="button">
+            <span class="dot mauve"></span>
+            Source Cross-Check Log
+          </button>
+          <button class="tool-shortcut" data-open-tool="transparency" type="button">
+            <span class="dot blush"></span>
+            Generator Transparansi
+          </button>
+        </div>
+      </div>
+
+      <div class="sidebar-footer">
+        <div class="mini-progress-box">
+          <div class="mini-progress-head">
+            <span>Progres Tantangan</span>
+            <strong id="sidebar-pct">0%</strong>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="sidebar-bar" style="width: 0%"></div>
+          </div>
+        </div>
+        <button class="btn btn-ghost btn-xs w-full" id="btn-reset-data" type="button">Reset Data Lokal</button>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <div class="app-main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <h1 id="topbar-title" class="page-title">Beranda</h1>
+          <p id="topbar-subtitle" class="page-subtitle">Ringkasan tantangan 7 hari Etika AI Anda</p>
+        </div>
+        <div class="topbar-right">
+          <button class="chip-btn" id="btn-quick-privacy" type="button" title="Cek keamanan prompt">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <span class="hide-mobile">Cek Privasi</span>
+          </button>
+          <div class="day-badge" id="topbar-day-badge">Hari 1 / 7</div>
+        </div>
+      </header>
+
+      <main class="content-area">
+        <!-- VIEW 1: BERANDA (DASHBOARD) -->
+        <section id="view-dashboard" class="view active"></section>
+
+        <!-- VIEW 2: BASELINE & EVALUASI -->
+        <section id="view-baseline" class="view"></section>
+
+        <!-- VIEW 3: AKSI 7 HARI & CHECKLIST -->
+        <section id="view-missions" class="view"></section>
+
+        <!-- VIEW 4: BUKTI (EVIDENCE VAULT) -->
+        <section id="view-vault" class="view"></section>
+
+        <!-- VIEW 5: REFLEKSI & PARTNER -->
+        <section id="view-reflection" class="view"></section>
+      </main>
+    </div>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav class="mobile-nav" aria-label="Navigasi Mobile">
+      <button class="mobile-nav-item active" data-view="dashboard" type="button">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
+        <span>Beranda</span>
+      </button>
+      <button class="mobile-nav-item" data-view="baseline" type="button">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>
+        <span>Evaluasi</span>
+      </button>
+      <button class="mobile-nav-item" data-view="missions" type="button">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+        <span>7 Hari</span>
+      </button>
+      <button class="mobile-nav-item" data-view="vault" type="button">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+        <span>Bukti</span>
+      </button>
+      <button class="mobile-nav-item" data-view="reflection" type="button">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        <span>Refleksi</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- ================= MODALS ================= -->
+  <div id="modal-backdrop" class="modal-backdrop" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-header">
+        <div>
+          <span id="modal-eyebrow" class="eyebrow">Alat Etika AI</span>
+          <h2 id="modal-title">Modal Title</h2>
+        </div>
+        <button class="icon-btn" id="modal-close" type="button" aria-label="Tutup modal">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <!-- Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/tools.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
