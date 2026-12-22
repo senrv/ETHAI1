@@ -226,6 +226,8 @@
         this.enterApp('dashboard');
       });
       document.getElementById('btn-back-landing').addEventListener('click', () => this.goLanding());
+      document.getElementById('btn-topbar-landing').addEventListener('click', () => this.goLanding());
+      document.getElementById('btn-sidebar-landing').addEventListener('click', () => this.goLanding());
 
       document.querySelectorAll('.nav-item, .mobile-nav-item').forEach((btn) => {
         btn.addEventListener('click', () => this.navigate(btn.dataset.view));

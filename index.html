@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#03122F" />
   <title>EthicAI Tracker — AI Ethics Companion (Tantangan 7 Hari)</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" sizes="192x192" href="assets/favicon.png" />
   <link rel="manifest" href="manifest.json" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -256,6 +259,10 @@
             <div class="progress-fill" id="sidebar-bar" style="width: 0%"></div>
           </div>
         </div>
+        <button class="btn btn-secondary btn-xs w-full" id="btn-sidebar-landing" type="button">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+          <span>Kembali ke Halaman Depan</span>
+        </button>
         <button class="btn btn-ghost btn-xs w-full" id="btn-reset-data" type="button">Reset Data Lokal</button>
       </div>
     </aside>
@@ -268,6 +275,10 @@
           <p id="topbar-subtitle" class="page-subtitle">Ringkasan tantangan 7 hari Etika AI Anda</p>
         </div>
         <div class="topbar-right">
+          <button class="btn btn-ghost btn-sm" id="btn-topbar-landing" type="button" title="Kembali ke Halaman Depan (Landing Page)">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 10v10h14V10"/></svg>
+            <span class="hide-mobile">Halaman Depan</span>
+          </button>
           <button class="chip-btn" id="btn-quick-privacy" type="button" title="Cek keamanan prompt">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
             <span class="hide-mobile">Cek Privasi</span>
